@@ -1,0 +1,47 @@
+.field {
+    position: relative;
+    
+
+    &:has(.field__input:not(:placeholder-shown)) .field__label {
+        color: var(--color-black);
+        scale: 0.8;
+        translate: -4.9em -2.6em;
+    }
+
+}
+
+.field__label {
+    position: absolute;
+    width: 100%;
+    top: 50%;
+    left: 40px;
+    color: var(--color-gray-3);
+    translate: 0 -50%;
+}
+
+.field__input {
+    box-sizing: border-box;
+    width: 100%;
+    height: var(--input-height);
+    padding-left: 40px;
+    padding-right: 10px;
+    border: var(--border);
+    border-radius: var(--border-radius);
+
+    &[type="search"] {
+        background-image: url('../../assets/icon-search_black.svg');
+        background-position: 10px;
+        background-size: 16px;
+        background-repeat: no-repeat;
+    }
+
+    &:hover,
+    &:focus {
+        border-color: var(--color-dark-2);
+    }
+
+    &:focus {
+        background-color: var(--color-gray-2);
+        outline: none;
+    }
+}

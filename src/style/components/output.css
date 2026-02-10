@@ -1,0 +1,42 @@
+.output {
+    position: relative;
+
+    &:has(.output__input:focus) .output__label,
+    &:has(.output__input:not(:placeholder-shown)) .output__label {
+        display: none !important;
+    }
+}
+
+.output__label {
+    position: absolute;
+    width: auto;
+    top: 50%;
+    left: 0;
+    color: var(--color-black);
+    translate: 0 -50%;
+    pointer-events: none;
+}
+
+
+.output__input {
+    box-sizing: border-box;
+    width: 100%;
+    height: var(--input-height);
+    padding-left: 0;
+    padding-right: 10px;
+    outline: none;
+}
+
+textarea.output__input {
+    height: 550px;
+    line-height: 1.4;
+    padding-left: 0;
+    padding-right: 10px;
+    padding-top: 10px;
+}
+
+textarea.output__input+.output__label {
+    top: 15px !important;
+    transform: none !important;
+    translate: 0 0 !important;
+}

@@ -1,0 +1,13 @@
+import './reset.css'
+import './fonts.css'
+import './variables.css'
+import './globals.css'
+
+import './components/note.css'
+import './components/note-list.css'
+import './components/field.css'
+import './components/note-item.css'
+import './components/button.css'
+import './components/note-form.css'
+import './components/output.css'
+import './components/dropdown.css'
